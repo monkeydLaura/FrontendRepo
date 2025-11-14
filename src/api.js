@@ -33,4 +33,4 @@ export const deleteReseña = async (id) => {
     });
     if (!res.ok) throw new Error(`Error ${res.status}`);
     return await res.json();
-};
+};// Commit 9 placeholder
